@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋 
+# Hi there, I'm Loveth Chinenyenwa Edeugwu 👋 
 
 <p align="center">
   <img src="https://demolab.com+🧪;Transitioning+to+Full-Stack+Developer+💻;Building+Tech+to+Solve+Real-World+Problems+🚀" alt="Typing SVG" />
