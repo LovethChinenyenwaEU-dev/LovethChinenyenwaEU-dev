@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:2563eb,100:06b6d4&text=Loveth%20Chinenyewa%20Edeugwu&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=900&lines=Full-Stack+Software+Developer;Medical+Laboratory+Sciences;Always+Learning+New+Technologies)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=900&lines=Full-Stack+Software+Developer;Medical+Laboratory+Scientist;Always+Learning+New+Technologies)](https://git.io/typing-svg)
 
 <p align="center">
 
