@@ -137,58 +137,7 @@ I enjoy learning modern technologies, developing scalable applications, and cont
 ✓ Cybersecurity
 
 ✓ Open Source
-```
-
-
-# 📊 Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LovethChinenyenwaEU-dev&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-## 📈 GitHub Statistics
-
-<p align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=LovethChinenyenwaEU-dev&show_icons=true&theme=tokyonight"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LovethChinenyenwaEU-dev&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/LovethChinenyenwaEU-dev/LovethChinenyenwaEU-dev/output/github-contribution-grid-snake.svg"/>
-
-</p>
----
-
-# 📄 Resume
-
-<p align="center">
-
-<a href="https://drive.google.com/file/d/1JSWEmb2j9eS8h2q4S0PBGGpoasqypMIV/view?usp=sharing">
-
-<img src="https://img.shields.io/badge/View%20Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader"/>
-
-</a>
-
-</p>
----
-
-# 🌐 Portfolio
-
-https://LovethChinenyenwaEU-devportfolio.netlify.app/
-
----
+``` 
 
 # 💬 Quote
 
